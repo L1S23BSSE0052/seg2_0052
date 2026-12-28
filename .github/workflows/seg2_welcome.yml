@@ -15,5 +15,3 @@ jobs:
           echo "${{github.repository}}"
           echo "${{github.repository_owner}}"
           echo "${{github.actor}}"
-          echo "${{runner.os}}"
-          echo "${{runner.arch}}"
